@@ -164,6 +164,28 @@ window.CATALOGO = {
                          "createdAt":  1794333500003
                      },
                      {
+                         "id": "natal-jesus-trico-em-pe",
+                         "catalogId": "natal",
+                         "name": "Jesus efeito tricô em pé",
+                         "description": "Jesus em pé com textura de tricô: cabelo e barba marrons, túnica branca, sandálias e rostinho fofo. Impresso em 3D em peças coloridas montadas à mão. Combina com o Jesus sentadinho, o Papai Noel, a rena e o boneco de neve da coleção em tricô, e também com presépios.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 7 cm de altura\n- Cores: marrom, pele, branco e preto (cores reais do filamento)\n- Peças coladas, firmes e leves\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peças pequenas, não indicado para menores de 3 anos.",
+                         "material": "PLA",
+                         "colors": [
+                             "#AD7350",
+                             "#F7D7A6",
+                             "#FFFFFF",
+                             "#000000"
+                         ],
+                         "colorText": "marrom, pele, branco e preto",
+                         "dims": null,
+                         "gallery": [
+                             "img/natal-jesus-trico-em-pe-g1.jpg",
+                             "img/natal-jesus-trico-em-pe-g2.jpg",
+                             "img/natal-jesus-trico-em-pe-g3.jpg"
+                         ],
+                         "image": "img/natal-jesus-trico-em-pe.jpg",
+                         "createdAt": 1796126400000
+                     },
+                     {
                          "id":  "natal-kit-bandeja",
                          "kitItems":  ["natal-papai-noel-trico", "natal-arvore-minimalista", "natal-rena-trico", "natal-bandeja"
 ],
