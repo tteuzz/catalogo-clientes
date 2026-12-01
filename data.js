@@ -425,7 +425,8 @@ window.CATALOGO = {
                                       17.1,
                                       37
                                   ],
-                         "image":  "img/natal-mini-jesus-sentado.webp",
+                         "gallery":  ["img/natal-mini-jesus-sentado-g1.jpg","img/natal-mini-jesus-sentado-g2.jpg","img/natal-mini-jesus-sentado-g3.jpg","img/natal-mini-jesus-sentado-g4.jpg"],
+    "image":  "img/natal-mini-jesus-sentado.webp",
                          "createdAt":  1794333500001
                      },
                      {
