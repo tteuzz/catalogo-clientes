@@ -1,11 +1,12 @@
 window.CATALOGO = {
-    "updated":  "2026-11-13",
+    "updated":  "2026-12-01",
     "catalogs":  [
                      {
                          "id":  "natal",
                          "name":  "Natal",
                          "color":  "red"
-                     }
+                     },
+                     {"id":"minis","name":"Minis sentados","color":"blue"}
                  ],
     "config":  {
                    "resaleMargin":  25,
@@ -409,7 +410,7 @@ window.CATALOGO = {
 },
                      {
                          "id":  "natal-mini-jesus-sentado",
-                         "catalogId":  "natal",
+                         "catalogId":  "minis",
                          "name":  "Mini Jesus sentado (monitor ou prateleira)",
                          "description":  "Mini Jesus sentado, feito para ficar na borda do monitor, da prateleira ou do nicho. Um enfeite delicado que vira conversa no escritório e é ótimo para lembrancinha.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: branco, marrom, pele e preto (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
                          "material":  "PLA",
@@ -839,6 +840,298 @@ window.CATALOGO = {
     "gallery":  ["img/natal-gnomo-boneco-rena-g1.jpg", "img/natal-gnomo-boneco-rena-g2.jpg", "img/natal-gnomo-boneco-rena-g3.jpg", "img/natal-gnomo-boneco-rena-g4.jpg", "img/natal-gnomo-boneco-rena-g5.jpg", "img/natal-gnomo-boneco-rena-g6.jpg"],
     "image":  "img/natal-gnomo-boneco-rena.jpg",
     "createdAt":  1794860018000
+},
+{
+    "id": "mini-carlo-acutis",
+    "catalogId": "minis",
+    "name": "Mini Carlo Acutis sentado (monitor ou prateleira)",
+    "description": "Mini Carlo Acutis sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. Uma lembrança do primeiro santo millennial, o padroeiro da internet. Ótimo presente para catequistas, jovens e grupos de oração.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-carlo-acutis-g1.jpg",
+        "img/mini-carlo-acutis-g2.jpg",
+        "img/mini-carlo-acutis-g3.jpg"
+    ],
+    "image": "img/mini-carlo-acutis.jpg",
+    "createdAt": 1796162400000
+},
+{
+    "id": "mini-frei-gilson",
+    "catalogId": "minis",
+    "name": "Mini Frei Gilson sentado (monitor ou prateleira)",
+    "description": "Mini Frei Gilson sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. Miniatura do Frei Gilson com o hábito marrom. Presente certeiro para quem acompanha o terço e as orações dele.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-frei-gilson-g1.jpg",
+        "img/mini-frei-gilson-g2.jpg"
+    ],
+    "image": "img/mini-frei-gilson.jpg",
+    "createdAt": 1796162400001
+},
+{
+    "id": "mini-moises",
+    "catalogId": "minis",
+    "name": "Mini Moisés sentado (monitor ou prateleira)",
+    "description": "Mini Moisés sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. Moisés com as tábuas dos Dez Mandamentos. Lindo para quem ama as histórias da Bíblia, catequese e escola dominical.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-moises-g1.jpg",
+        "img/mini-moises-g2.jpg",
+        "img/mini-moises-g3.jpg"
+    ],
+    "image": "img/mini-moises.jpg",
+    "createdAt": 1796162400002
+},
+{
+    "id": "mini-nossa-senhora-aparecida",
+    "catalogId": "minis",
+    "name": "Mini Nossa Senhora Aparecida sentada (monitor ou prateleira)",
+    "description": "Mini Nossa Senhora Aparecida sentadinha, feita para ficar na borda do monitor, da prateleira ou do nicho. Nossa Senhora Aparecida com o manto azul e a coroa. Uma proteção delicada para a mesa de trabalho, a estante ou o oratório.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-nossa-senhora-aparecida-g1.jpg",
+        "img/mini-nossa-senhora-aparecida-g2.jpg"
+    ],
+    "image": "img/mini-nossa-senhora-aparecida.jpg",
+    "createdAt": 1796162400003
+},
+{
+    "id": "mini-padre-cicero",
+    "catalogId": "minis",
+    "name": "Mini Padre Cícero sentado (monitor ou prateleira)",
+    "description": "Mini Padre Cícero sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. Padre Cícero com chapéu e batina preta. Lembrança querida para quem tem devoção ao Padim Ciço.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-padre-cicero-g1.jpg",
+        "img/mini-padre-cicero-g2.jpg",
+        "img/mini-padre-cicero-g3.jpg"
+    ],
+    "image": "img/mini-padre-cicero.jpg",
+    "createdAt": 1796162400004
+},
+{
+    "id": "mini-preta-velha",
+    "catalogId": "minis",
+    "name": "Mini Preta Velha sentada (monitor ou prateleira)",
+    "description": "Mini Preta Velha sentadinha, feita para ficar na borda do monitor, da prateleira ou do nicho. Preta Velha com roupa branca e lenço na cabeça. Para o congá, o altar ou para presentear quem tem carinho pelos pretos velhos.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-preta-velha-g1.jpg",
+        "img/mini-preta-velha-g2.jpg",
+        "img/mini-preta-velha-g3.jpg"
+    ],
+    "image": "img/mini-preta-velha.jpg",
+    "createdAt": 1796162400005
+},
+{
+    "id": "mini-preto-velho",
+    "catalogId": "minis",
+    "name": "Mini Preto Velho sentado (monitor ou prateleira)",
+    "description": "Mini Preto Velho sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. Preto Velho com chapéu de palha e roupa branca. Para o congá, o altar ou para presentear quem tem carinho pelos pretos velhos.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-preto-velho-g1.jpg",
+        "img/mini-preto-velho-g2.jpg"
+    ],
+    "image": "img/mini-preto-velho.jpg",
+    "createdAt": 1796162400006
+},
+{
+    "id": "mini-santa-rita",
+    "catalogId": "minis",
+    "name": "Mini Santa Rita de Cássia sentada (monitor ou prateleira)",
+    "description": "Mini Santa Rita de Cássia sentadinha, feita para ficar na borda do monitor, da prateleira ou do nicho. Santa Rita de Cássia com o hábito preto, a santa das causas impossíveis. Uma lembrança cheia de fé para presentear.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-santa-rita-g1.jpg",
+        "img/mini-santa-rita-g2.jpg",
+        "img/mini-santa-rita-g3.jpg"
+    ],
+    "image": "img/mini-santa-rita.jpg",
+    "createdAt": 1796162400007
+},
+{
+    "id": "mini-santa-teresinha",
+    "catalogId": "minis",
+    "name": "Mini Santa Teresinha sentada (monitor ou prateleira)",
+    "description": "Mini Santa Teresinha sentadinha, feita para ficar na borda do monitor, da prateleira ou do nicho. Santa Teresinha do Menino Jesus com as rosas. Presente delicado para devotas e lembrancinha de batizado ou crisma.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-santa-teresinha-g1.jpg",
+        "img/mini-santa-teresinha-g2.jpg",
+        "img/mini-santa-teresinha-g3.jpg"
+    ],
+    "image": "img/mini-santa-teresinha.jpg",
+    "createdAt": 1796162400008
+},
+{
+    "id": "mini-santo-antonio",
+    "catalogId": "minis",
+    "name": "Mini Santo Antônio sentado (monitor ou prateleira)",
+    "description": "Mini Santo Antônio sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. Santo Antônio com o Menino Jesus e o lírio. Perfeito para quem está pedindo um amor, festa junina e lembrancinha de casamento.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-santo-antonio-g1.jpg",
+        "img/mini-santo-antonio-g2.jpg",
+        "img/mini-santo-antonio-g3.jpg"
+    ],
+    "image": "img/mini-santo-antonio.jpg",
+    "createdAt": 1796162400009
+},
+{
+    "id": "mini-sao-bento",
+    "catalogId": "minis",
+    "name": "Mini São Bento sentado (monitor ou prateleira)",
+    "description": "Mini São Bento sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. São Bento com a cruz, o protetor contra todo mal. Uma proteção discreta para o monitor, a estante ou a entrada de casa.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-sao-bento-g1.jpg",
+        "img/mini-sao-bento-g2.jpg",
+        "img/mini-sao-bento-g3.jpg"
+    ],
+    "image": "img/mini-sao-bento.jpg",
+    "createdAt": 1796162400010
+},
+{
+    "id": "mini-sao-francisco",
+    "catalogId": "minis",
+    "name": "Mini São Francisco de Assis sentado (monitor ou prateleira)",
+    "description": "Mini São Francisco de Assis sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. São Francisco de Assis com o hábito marrom, o santo dos animais e da natureza. Ótimo presente para quem ama os pets.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-sao-francisco-g1.jpg",
+        "img/mini-sao-francisco-g2.jpg",
+        "img/mini-sao-francisco-g3.jpg",
+        "img/mini-sao-francisco-g4.jpg"
+    ],
+    "image": "img/mini-sao-francisco.jpg",
+    "createdAt": 1796162400011
+},
+{
+    "id": "mini-sao-jose",
+    "catalogId": "minis",
+    "name": "Mini São José sentado (monitor ou prateleira)",
+    "description": "Mini São José sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. São José com o manto verde, protetor das famílias e dos trabalhadores. Lembrança linda para pai, avô ou padrinho.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-sao-jose-g1.jpg",
+        "img/mini-sao-jose-g2.jpg",
+        "img/mini-sao-jose-g3.jpg"
+    ],
+    "image": "img/mini-sao-jose.jpg",
+    "createdAt": 1796162400012
+},
+{
+    "id": "mini-sao-miguel",
+    "catalogId": "minis",
+    "name": "Mini São Miguel Arcanjo sentado (monitor ou prateleira)",
+    "description": "Mini São Miguel Arcanjo sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. São Miguel Arcanjo com espada e escudo, o anjo protetor. Para proteger o cantinho de trabalho e a casa.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "material": "PLA",
+    "colors": [],
+    "colorText": "colorido, como nas fotos",
+    "dims": [
+        16.7,
+        17.1,
+        37
+    ],
+    "gallery": [
+        "img/mini-sao-miguel-g1.jpg",
+        "img/mini-sao-miguel-g2.jpg",
+        "img/mini-sao-miguel-g3.jpg"
+    ],
+    "image": "img/mini-sao-miguel.jpg",
+    "createdAt": 1796162400013
 }
 ]
 };
