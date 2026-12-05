@@ -1070,27 +1070,6 @@ window.CATALOGO = {
     ],
     "image": "img/mini-sao-jose.jpg",
     "createdAt": 1796162400012
-},
-{
-    "id": "mini-sao-miguel",
-    "catalogId": "minis",
-    "name": "Mini São Miguel Arcanjo sentado (monitor ou prateleira)",
-    "description": "Mini São Miguel Arcanjo sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. São Miguel Arcanjo com espada e escudo, o anjo protetor. Para proteger o cantinho de trabalho e a casa.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
-    "material": "PLA",
-    "colors": [],
-    "colorText": "colorido, como nas fotos",
-    "dims": [
-        16.7,
-        17.1,
-        37
-    ],
-    "gallery": [
-        "img/mini-sao-miguel-g1.jpg",
-        "img/mini-sao-miguel-g2.jpg",
-        "img/mini-sao-miguel-g3.jpg"
-    ],
-    "image": "img/mini-sao-miguel.jpg",
-    "createdAt": 1796162400013
 }
 ]
 };
