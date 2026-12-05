@@ -298,6 +298,8 @@ async function loadPrices(){
   try{ const t=await fetch('precos.csv?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'');
     t.split(/\r?\n/).slice(1).forEach(l=>{ const p=l.split(';'); if(p.length<3) return; const v=parseFloat(p[p.length-1].trim().replace(/[R$\s]/g,'').replace(/\.(?=\d{3}(\D|$))/g,'').replace(',','.')); if(p[0].trim()&&isFinite(v)&&v>0) PRICES[p[0].trim()]=v; });
   }catch(e){}
+  /* produto fora da tabela de preços = removido; some mesmo com lista antiga no cache */
+  if(Object.keys(PRICES).length) D.products=D.products.filter(p=>PRICES[p.id]);
   render(); renderBag(); if(openId) renderDetail();
 }
 
