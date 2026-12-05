@@ -926,17 +926,16 @@ window.CATALOGO = {
 },
 {
     "id": "mini-preto-velho",
-    "options": [{"name": "Tamanho", "priced": true, "choices": [{"id": "mini", "label": "Mini (3,7 cm)"}, {"id": "grande", "label": "Grande (7,5 cm)"}]}],
     "catalogId": "minis",
-    "name": "Mini Preto Velho sentado (monitor ou prateleira)",
-    "description": "Mini Preto Velho sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. Preto Velho com chapéu de palha e roupa branca. Para o congá, o altar ou para presentear quem tem carinho pelos pretos velhos.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: mini, cerca de 4 cm de altura, ou grande, cerca de 7,5 cm (com o banquinho)\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+    "name": "Mini Preto Velho sentado no banquinho",
+    "description": "Mini Preto Velho sentadinho no banquinho, para enfeitar a prateleira, o nicho ou a mesa. Preto Velho com chapéu de palha, roupa branca e cachimbo. Para o congá, o altar ou para presentear quem tem carinho pelos pretos velhos.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 7,5 cm de altura, com o banquinho\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
     "material": "PLA",
     "colors": [],
     "colorText": "colorido, como nas fotos",
     "dims": [
-        16.7,
-        17.1,
-        37
+        36.2,
+        49.6,
+        75
     ],
     "gallery": [
         "img/mini-preto-velho-g1.jpg",
