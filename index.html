@@ -223,7 +223,7 @@ const MODE="revenda";
 const PHONE='5511954023947';
 /* pagamento online (Mercado Pago, via Cloudflare Worker). Vazio = só pedido pelo WhatsApp */
 const CHECKOUT_URL='https://catalogo-checkout.auditoredigitalsolutions.workers.dev';
-const FRETE={sp:{label:'Quero entrega em SP',cost:13},sem:{label:'Sem frete — retiro / combino pelo WhatsApp',cost:0}}; /* cost 0 = sem frete, CEP e endereço opcionais */
+const FRETE={sp:{label:'Entrega em SP',cost:13},retirada:{label:'Retirada (sem frete)',cost:0}}; /* cost 0 = retirada: sem frete, CEP e endereço opcionais */
 const PAY=MODE==='vitrine'&&!!CHECKOUT_URL;
 const WA_ORDER=!PAY; /* com pagamento no site, a vitrine não oferece pedido pelo WhatsApp (só "Falar no WhatsApp" para dúvidas) */
 const $=id=>document.getElementById(id);
@@ -246,7 +246,7 @@ const T = REV ? {
 } : {
   h1:'Decoração e Presentes <span>3D</span>',
   sub:'Peças impressas em 3D sob encomenda, feitas uma a uma com cores reais do filamento. Escolha, monte seu pedido e pague com Pix ou cartão.',
-  how:[['Escolha','Adicione as peças e kits que quiser, com cor e tamanho.'],['Pague no site','Pix ou cartão em até 6x, pelo Mercado Pago. Entrega em SP por R$ 13,00 ou sem frete, se preferir retirar.'],['Receba','Produção em poucos dias úteis e entrega no seu endereço.']],
+  how:[['Escolha','Adicione as peças e kits que quiser, com cor e tamanho.'],['Pague no site','Pix ou cartão em até 6x, pelo Mercado Pago. Entrega em SP por R$ 13,00 ou retirada sem frete.'],['Receba','Produção em poucos dias úteis e entrega no seu endereço.']],
   price:'Preço', priceLong:'Preço',
   waTop:'Olá! Vi o catálogo de decoração 3D e quero fazer um pedido.',
   orderHead:'Olá! Quero fazer este pedido pelo catálogo:',
@@ -471,7 +471,7 @@ function renderBagSheet(){
      '<div class="total"><span>Total</span><span id="bTot">'+(tot?BRL(tot):'A combinar')+'</span></div>'+
      '<label class="fl">Seu nome<input id="fName" autocomplete="name" value="'+esc(EXTRA.name||'')+'"></label>'+
      (PAY?'<label class="fl">WhatsApp (com DDD)<input id="fPhone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="11 91234-5678" value="'+esc(EXTRA.phone||'')+'"></label>'+
-       '<label class="fl">Frete<select id="fShip" class="sel">'+Object.keys(FRETE).map(k=>'<option value="'+k+'">'+esc(FRETE[k].label)+(FRETE[k].cost?' — frete '+BRL(FRETE[k].cost):'')+'</option>').join('')+(WA_ORDER?'<option value="outro">Outro estado — frete combinado no WhatsApp</option>':'')+'</select></label>'+
+       '<label class="fl">Entrega ou retirada<select id="fShip" class="sel">'+Object.keys(FRETE).map(k=>'<option value="'+k+'">'+esc(FRETE[k].label)+(FRETE[k].cost?' — frete '+BRL(FRETE[k].cost):'')+'</option>').join('')+(WA_ORDER?'<option value="outro">Outro estado — frete combinado no WhatsApp</option>':'')+'</select></label>'+
        '<label class="fl" id="lCep">CEP<input id="fCep" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" maxlength="9" value="'+esc(EXTRA.cep||'')+'"></label>'+
        '<label class="fl" id="lAddr">Endereço (rua, número, complemento e bairro)<input id="fAddr" autocomplete="street-address" value="'+esc(EXTRA.addr||'')+'"></label>':'')+
      '<label class="fl">Cidade<input id="fCity" autocomplete="address-level2" value="'+esc(EXTRA.city||'')+'"></label>'+
@@ -479,7 +479,7 @@ function renderBagSheet(){
      (PAY?'<button class="btn lg" type="button" id="bPay">Pagar com Pix ou cartão</button><p class="note" id="bPayNote" style="margin:0"></p>':'')+
      (WA_ORDER?'<a class="btn wa lg" id="bSend" target="_blank" rel="noopener">'+WA_SVG+'Enviar pedido pelo WhatsApp</a>':'')+
      '<button class="btn plain" type="button" id="bClear">Esvaziar pedido</button>'+
-     '<p class="note" style="margin:0">'+(PAY?'Entregamos no estado de São Paulo (ou sem frete, se você preferir retirar). Depois do pagamento, o pedido entra na fila de produção e falamos com você pelo WhatsApp informado.':'O pedido só é confirmado depois da conversa no WhatsApp. Cores, prazo e entrega são combinados por lá.')+'</p>'
+     '<p class="note" style="margin:0">'+(PAY?'Entregamos no estado de São Paulo (ou retirada, sem frete). Depois do pagamento, o pedido entra na fila de produção e falamos com você pelo WhatsApp informado.':'O pedido só é confirmado depois da conversa no WhatsApp. Cores, prazo e entrega são combinados por lá.')+'</p>'
    :'<div class="empty">Seu pedido está vazio. Toque em <b>Adicionar</b> nos produtos para montar a lista.</div>')+
   '</div>';
   $('bClose').onclick=closeBag;
@@ -488,7 +488,7 @@ function renderBagSheet(){
   if(PAY&&EXTRA.ship) $('fShip').value=FRETE[EXTRA.ship]||EXTRA.ship==='outro'?EXTRA.ship:'sp';
   const sync=()=>{ EXTRA={name:$('fName').value.trim(),city:$('fCity').value.trim(),obs:$('fObs').value.trim()};
     if(PAY){ Object.assign(EXTRA,{phone:$('fPhone').value.trim(),cep:$('fCep').value.trim(),addr:$('fAddr').value.trim(),ship:$('fShip').value});
-      const f=FRETE[EXTRA.ship]; $('bFrete').textContent=f?(f.cost?BRL(f.cost):'sem frete'):'a combinar'; $('lCep').hidden=$('lAddr').hidden=!!(f&&!f.cost); $('bTot').textContent=f?BRL(tot+f.cost):BRL(tot)+' + frete';
+      const f=FRETE[EXTRA.ship]; $('bFrete').textContent=f?(f.cost?BRL(f.cost):'R$ 0,00 (retirada)'):'a combinar'; $('lCep').hidden=$('lAddr').hidden=!!(f&&!f.cost); $('bTot').textContent=f?BRL(tot+f.cost):BRL(tot)+' + frete';
       $('bPay').hidden=!f; $('bPayNote').textContent=f?'Você vai para a página segura do Mercado Pago. Pix ou cartão em até 6x.':''; }
     try{ localStorage.setItem(T.key+'-dados',JSON.stringify(EXTRA)); }catch(e){} if($('bSend')) $('bSend').href=waLink(orderText(bagLines(),EXTRA)); };
   ['fName','fCity','fObs','fPhone','fCep','fAddr'].forEach(i=>{ if($(i)) $(i).addEventListener('input',sync); }); if(PAY) $('fShip').addEventListener('change',sync); sync();
